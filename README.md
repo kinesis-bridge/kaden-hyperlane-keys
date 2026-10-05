@@ -45,8 +45,10 @@
 
 ## vinteCincoAbril
 *In honor of our Portuguese friends, liberty and peace, through the power of Carnations* 
-- Ethereum: ``TBD``
+- Ethereum: ``0x6CA4cb8ae403E22b8cd80058b6eb95AAB076A42f``
 - Kadena: ``0x5895a6038ac422f74932cb5fbfe028d15de7d424``
+
+
 **Not yet activated**
 
 ## forth
